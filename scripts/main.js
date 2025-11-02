@@ -1,5 +1,3 @@
-// Image switcher code
-
 const myImage = document.querySelector("img");
 
 myImage.addEventListener("click", () => {
@@ -11,8 +9,6 @@ myImage.addEventListener("click", () => {
     }
 });
 
-
-// Personalized welcome message code
 
 let myButton = document.querySelector('button');
 let myHeading = document.querySelector('h1');
@@ -37,3 +33,4 @@ if (!localStorage.getItem('name')) {
 myButton.addEventListener("click", () => {
     setUserName();
 });
+
